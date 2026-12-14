@@ -148,7 +148,7 @@ export const topics: Topic[] = [
         posts: [
           {
             slug: "log-kya-kahenge-therapy",
-            title: "Log Kya Kahenge? Questions to Ask Yourself About Therapy",
+            title: "Considering Therapy in an Indian Family? Here Are a Few Questions to Truly Ask Yourself",
             description:
               "Nine questions to sit with when the fear of judgement is getting in the way of seeking support.",
           },

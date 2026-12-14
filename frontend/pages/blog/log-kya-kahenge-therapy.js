@@ -13,7 +13,7 @@ const blogPostingSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline:
-    "Log Kya Kahenge? Questions to Ask Yourself About Therapy",
+    "Considering Therapy in an Indian Family? Here Are a Few Questions to Truly Ask Yourself",
   description:
     "When the fear of what others will think is stopping you from seeking therapy, here are nine questions worth sitting with before you decide.",
   datePublished: "2026-11-17",
@@ -42,7 +42,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "Log Kya Kahenge? Questions to Ask Yourself About Therapy",
+      name: "Considering Therapy in an Indian Family? Here Are a Few Questions to Truly Ask Yourself",
       item: POST_URL,
     },
   ],
@@ -52,7 +52,7 @@ export default function LogKyaKahengeTherpy() {
   return (
     <>
       <Head>
-        <title>Log Kya Kahenge? Questions to Ask Yourself About Therapy</title>
+        <title>Considering Therapy in an Indian Family? A Few Questions to Ask Yourself</title>
         <meta
           name="description"
           content="When the fear of what others will think is stopping you from seeking therapy, here are nine questions worth sitting with before you decide."
@@ -63,7 +63,7 @@ export default function LogKyaKahengeTherpy() {
         <meta property="og:type" content="article" />
         <meta
           property="og:title"
-          content="Log Kya Kahenge? Questions to Ask Yourself About Therapy"
+          content="Considering Therapy in an Indian Family? A Few Questions to Ask Yourself"
         />
         <meta
           property="og:description"
@@ -80,7 +80,7 @@ export default function LogKyaKahengeTherpy() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Log Kya Kahenge? Questions to Ask Yourself About Therapy"
+          content="Considering Therapy in an Indian Family? A Few Questions to Ask Yourself"
         />
         <meta
           name="twitter:description"
@@ -183,8 +183,7 @@ export default function LogKyaKahengeTherpy() {
                 marginBottom: "1rem",
               }}
             >
-              What to ask yourself when everyone around you is asking,
-              &ldquo;Log kya kahenge?&rdquo; &mdash; when you mention therapy.
+              Considering therapy in an Indian family? Here are a few questions to truly ask yourself.
             </motion.h1>
 
             {/* Byline */}
