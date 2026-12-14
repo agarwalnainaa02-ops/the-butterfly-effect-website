@@ -279,6 +279,7 @@ const DEDICATED_SLUGS = [
   "how-to-tell-your-indian-parents-you-want-to-move-out",
   "log-kya-kahenge-therapy",
   "log-kya-kahenge-appearance",
+  "log-kya-kahenge-drop-year",
 ];
 
 export async function getStaticPaths() {

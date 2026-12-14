@@ -176,6 +176,17 @@ export const topics: Topic[] = [
           },
         ],
       },
+      {
+        heading: "About academic pressure",
+        posts: [
+          {
+            slug: "log-kya-kahenge-drop-year",
+            title: "What to Ask Yourself When You Fail an Exam or Take a Drop Year",
+            description:
+              "Eight questions for when a disappointing result stops being about academics and starts being about everything else.",
+          },
+        ],
+      },
     ],
   },
   {
