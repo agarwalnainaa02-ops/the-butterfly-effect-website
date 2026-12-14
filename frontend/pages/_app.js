@@ -3,7 +3,7 @@ import "../src/App.css";
 import Script from "next/script";
 import { ebGaramond } from "../lib/fonts";
 
-const GA_ID = "G-TTV9EE7V1G";
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-TTV9EE7V1G";
 
 export default function App({ Component, pageProps }) {
   const gaEnabled = process.env.NODE_ENV === "production";
