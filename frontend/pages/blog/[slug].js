@@ -277,6 +277,7 @@ const DEDICATED_SLUGS = [
   "partner-or-family-fit-arranged-marriage",
   "i-dont-think-therapy-will-work-for-me",
   "how-to-tell-your-indian-parents-you-want-to-move-out",
+  "log-kya-kahenge-therapy",
 ];
 
 export async function getStaticPaths() {

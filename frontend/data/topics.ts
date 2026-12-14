@@ -131,6 +131,43 @@ export const topics: Topic[] = [
     ],
   },
   {
+    slug: "log-kya-kahenge",
+    navLabel: "Log kya kahenge?",
+    pageTitle: "Log kya kahenge?",
+    seoTitle: "Log Kya Kahenge? Questions to Ask Yourself | The Butterfly Effect",
+    metaDescription:
+      "When everyone around you is asking 'log kya kahenge?', it can be hard to hear your own answer. Questions to sit with when social judgement is making decisions for you.",
+    cardDescription: "When social judgement is making decisions for you.",
+    canonical: `${SITE_URL}/blog/topics/log-kya-kahenge`,
+    introParagraphs: [
+      "When everyone around you is asking 'log kya kahenge?', it can be hard to hear your own answer. These are the questions I'd encourage you to sit with — not to dismiss what others think, but to understand how much of your decision is actually yours.",
+    ],
+    groups: [
+      {
+        heading: "About therapy",
+        posts: [
+          {
+            slug: "log-kya-kahenge-therapy",
+            title: "Log Kya Kahenge? Questions to Ask Yourself About Therapy",
+            description:
+              "Nine questions to sit with when the fear of judgement is getting in the way of seeking support.",
+          },
+        ],
+      },
+      {
+        heading: "About independence",
+        posts: [
+          {
+            slug: "how-to-tell-your-indian-parents-you-want-to-move-out",
+            title: "How to Tell Your Indian Parents You Want to Move Out",
+            description:
+              "What's happening psychologically, and how to approach the conversation without it becoming a constitutional crisis.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "emotional-regulation",
     navLabel: "What even is emotional regulation?",
     pageTitle: "What even is emotional regulation?",
