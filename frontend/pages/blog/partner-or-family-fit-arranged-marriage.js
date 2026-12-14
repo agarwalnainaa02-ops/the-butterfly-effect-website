@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Navbar from "../../src/components/Navbar";
 import Footer from "../../src/components/Footer";
 import JsonLd from "../../src/components/JsonLd";
-import { WA_URL, trackWhatsApp } from "../../src/utils/booking";
+import BookingBox from "../../src/components/BookingBox";
 
 const SITE_URL = "https://www.thebutterflyeffecttherapy.com";
 const POST_URL = `${SITE_URL}/blog/partner-or-family-fit-arranged-marriage`;
@@ -527,30 +527,7 @@ export default function PartnerOrFamilyFitArrangedMarriage() {
             </ul>
           </div>
 
-          {/* Book a Session */}
-          <div className="mt-10 mb-12">
-            <a
-              href={WA_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackWhatsApp("blog - partner or family fit")}
-              className="btn-primary"
-              style={{ textDecoration: "none" }}
-            >
-              Book a Session &rarr;
-            </a>
-            <p
-              className="text-sm mt-3"
-              style={{
-                fontFamily: "'EB Garamond', serif",
-                color: "var(--tbe-dark-brown)",
-                opacity: 0.55,
-                letterSpacing: "0.03em",
-              }}
-            >
-              No pressure. Just a message to begin.
-            </p>
-          </div>
+          <BookingBox section="blog - partner or family fit" />
 
           {/* Author box */}
           <div

@@ -1,10 +1,9 @@
 ﻿import Head from "next/head";
 import Link from "next/link";
-import { useState, useCallback } from "react";
+import BookingBox from "../../src/components/BookingBox";
 import { motion } from "framer-motion";
 import Navbar from "../../src/components/Navbar";
 import Footer from "../../src/components/Footer";
-import BookingDialog from "../../src/components/BookingDialog";
 import JsonLd from "../../src/components/JsonLd";
 import { getAllPostSlugs, getPostData } from "../../lib/posts";
 
@@ -21,9 +20,6 @@ function formatDate(dateStr) {
 }
 
 export default function BlogPost({ postData }) {
-  const [bookingOpen, setBookingOpen] = useState(false);
-  const handleBookClick = useCallback(() => setBookingOpen(true), []);
-
   const postUrl = `${SITE_URL}/blog/${postData.slug}`;
 
   const blogPostingSchema = {
@@ -100,7 +96,7 @@ export default function BlogPost({ postData }) {
       </Head>
 
       <div style={{ minHeight: "100vh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
-        <Navbar onBookClick={handleBookClick} visible={true} />
+        <Navbar visible={true} />
 
         <article className="max-w-2xl mx-auto px-6 md:px-8 pt-40 pb-32">
           {/* Back link */}
@@ -197,27 +193,7 @@ export default function BlogPost({ postData }) {
             dangerouslySetInnerHTML={{ __html: postData.contentHtml }}
           />
 
-          {/* Footer call-to-action */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1.2, delay: 0.8 }}
-            className="mt-20 pt-10"
-            style={{ borderTop: "1px solid rgba(47,35,35,0.14)" }}
-          >
-            <p
-              className="font-hand text-2xl md:text-3xl mb-6"
-              style={{ color: "var(--tbe-warm-brown)", opacity: 0.82 }}
-            >
-              something resonated?
-            </p>
-            <button
-              onClick={handleBookClick}
-              className="btn-primary"
-            >
-              Book a Session →
-            </button>
-          </motion.div>
+          <BookingBox section={postData.slug} />
 
           {/* Author box */}
           <div
@@ -251,7 +227,6 @@ export default function BlogPost({ postData }) {
         </article>
 
         <Footer />
-        <BookingDialog open={bookingOpen} onClose={() => setBookingOpen(false)} />
       </div>
     </>
   );

@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Navbar from "../../src/components/Navbar";
 import Footer from "../../src/components/Footer";
 import JsonLd from "../../src/components/JsonLd";
-import { WA_URL, trackWhatsApp } from "../../src/utils/booking";
+import BookingBox from "../../src/components/BookingBox";
 
 const SITE_URL = "https://www.thebutterflyeffecttherapy.com";
 const POST_URL = `${SITE_URL}/blog/i-dont-think-therapy-will-work-for-me`;
@@ -783,48 +783,7 @@ export default function IDontThinkTherapyWillWorkForMe() {
 
             {/* TODO: link to a future "what to expect in your first therapy session" post */}
 
-            {/* Book a Session */}
-            <div className="mt-10 mb-12">
-              <ul
-                className="blog-body mb-6 pl-0"
-                style={{
-                  listStyle: "disc",
-                  paddingLeft: "1.4rem",
-                  fontFamily: "'EB Garamond', serif",
-                  fontSize: "clamp(1rem, 2vw, 1.1rem)",
-                  color: "var(--tbe-dark-brown)",
-                  opacity: 0.88,
-                  lineHeight: 1.8,
-                }}
-              >
-                <li><strong>Format:</strong> Online video sessions</li>
-                <li><strong>Availability:</strong> Across India</li>
-                <li><strong>Languages:</strong> Hindi and English</li>
-                <li><strong>Fees:</strong> Starting at &#8377;1,000 per session</li>
-                <li><strong>First step:</strong> A free 15-minute introductory call</li>
-              </ul>
-              <a
-                href={WA_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackWhatsApp("blog-therapy-wont-work")}
-                className="btn-primary"
-                style={{ textDecoration: "none" }}
-              >
-                Book a Session &rarr;
-              </a>
-              <p
-                className="text-sm mt-3"
-                style={{
-                  fontFamily: "'EB Garamond', serif",
-                  color: "var(--tbe-dark-brown)",
-                  opacity: 0.55,
-                  letterSpacing: "0.03em",
-                }}
-              >
-                No pressure. Just a message to begin.
-              </p>
-            </div>
+            <BookingBox section="blog-therapy-wont-work" />
 
             {/* Author box */}
             <div
