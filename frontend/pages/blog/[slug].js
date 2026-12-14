@@ -278,6 +278,7 @@ const DEDICATED_SLUGS = [
   "i-dont-think-therapy-will-work-for-me",
   "how-to-tell-your-indian-parents-you-want-to-move-out",
   "log-kya-kahenge-therapy",
+  "log-kya-kahenge-appearance",
 ];
 
 export async function getStaticPaths() {

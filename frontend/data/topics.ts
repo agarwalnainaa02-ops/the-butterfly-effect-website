@@ -165,6 +165,17 @@ export const topics: Topic[] = [
           },
         ],
       },
+      {
+        heading: "About your appearance",
+        posts: [
+          {
+            slug: "log-kya-kahenge-appearance",
+            title: "What to Ask Yourself When People Have Opinions About Your Appearance",
+            description:
+              "Eight questions for when tattoos, piercings or a haircut become a family discussion.",
+          },
+        ],
+      },
     ],
   },
   {
