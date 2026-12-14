@@ -276,6 +276,7 @@ const DEDICATED_SLUGS = [
   "good-wife-good-husband-expectations",
   "partner-or-family-fit-arranged-marriage",
   "i-dont-think-therapy-will-work-for-me",
+  "how-to-tell-your-indian-parents-you-want-to-move-out",
 ];
 
 export async function getStaticPaths() {
