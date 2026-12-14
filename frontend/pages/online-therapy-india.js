@@ -335,9 +335,34 @@ export default function OnlineTherapyIndia() {
                 the visibility of entering a mental health clinic.
               </p>
               <p>
-                Booking is via WhatsApp or email. There's no formal intake form. Just a
-                message, and we'll find a time.
+                Booking is via WhatsApp or email. After your message, I&rsquo;ll share a
+                short intake form, and we&rsquo;ll find a time.
               </p>
+              <ul
+                style={{
+                  fontFamily: "'EB Garamond', serif",
+                  fontSize: "clamp(1rem, 2vw, 1.15rem)",
+                  color: "var(--tbe-dark-brown)",
+                  opacity: 0.88,
+                  lineHeight: 1.8,
+                  listStyle: "disc",
+                  paddingLeft: "1.4rem",
+                  marginTop: "1rem",
+                }}
+              >
+                <li><strong>Languages:</strong> Hindi and English</li>
+                <li>
+                  <strong>Fees:</strong> Starting at &#8377;1,000 per session (
+                  <Link
+                    href="/fees-and-booking"
+                    style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "3px" }}
+                  >
+                    see fees and booking
+                  </Link>
+                  )
+                </li>
+                <li><strong>First step:</strong> A free 15-minute introductory call</li>
+              </ul>
             </motion.div>
           </motion.section>
 

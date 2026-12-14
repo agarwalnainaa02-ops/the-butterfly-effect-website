@@ -36,6 +36,16 @@ const faqs = [
   },
 ];
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
+
 const breadcrumb = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -130,6 +140,7 @@ export default function FAQ() {
           name="twitter:image"
           content={`${SITE_URL}/api/og?title=FAQ&sub=Online+Therapy+%26+Counselling`}
         />
+        <JsonLd data={faqSchema} />
         <JsonLd data={breadcrumb} />
       </Head>
 

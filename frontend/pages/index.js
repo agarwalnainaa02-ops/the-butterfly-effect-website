@@ -37,7 +37,7 @@ const localBusinessSchema = {
   name: "The Butterfly Effect",
   url: SITE_URL,
   logo: `${SITE_URL}/logo.svg`,
-  image: `${SITE_URL}/og-image.png`,
+  image: `${SITE_URL}/og-image.jpg`,
   description:
     "Online therapy and counselling in India. Working with anxiety, emotional patterns, relationships, self-worth, and identity. Sessions held via video call.",
   telephone: "+919989640090",
