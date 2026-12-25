@@ -48,7 +48,7 @@ Relationally: some acknowledgement — from yourself, or with someone else — o
 
 Therapeutically: understanding *why* you got here, not just *how to manage* it. For many people, burnout isn't a one-off event — it's a pattern, shaped by beliefs about productivity, worth, and what happens if you stop. That last part is where therapy tends to be most useful. Not as an optimisation tool, but as a place to understand the relationship between doing and being.
 
-If what's underneath the burnout feels connected to older, quieter patterns, [this piece on what we inherit without choosing to](/blog/on-carrying-things-that-arent-yours) is relevant. And if you've been sitting with whether to reach out, [here's what starting actually looks like](/blog/what-actually-happens-in-the-first-session).
+If what's underneath the burnout feels connected to older, quieter patterns, [this piece on what we inherit without choosing to](/blog/on-carrying-things-that-arent-yours) is relevant. And if you've been sitting with whether to reach out, [here's what starting actually looks like](/first-therapy-session).
 
 ---
 

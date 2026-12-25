@@ -289,7 +289,7 @@ export default function TopicHub({ topic }) {
                 marginBottom: "1.5rem",
               }}
             >
-              15-minute intro call, free. Online sessions in Hindi and English.
+              15-minute discovery call, free. Online sessions in Hindi and English.
             </p>
             <a
               href={WA_URL}

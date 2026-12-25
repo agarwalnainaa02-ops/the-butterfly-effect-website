@@ -46,7 +46,7 @@ Over time, something deeper shifts. The nervous system learns, slowly, that conn
 
 This usually requires both the relational work that happens inside therapy — where the therapeutic relationship itself becomes a place to experience something different — and work on the specific patterns, beliefs, and histories that shaped the attachment style in the first place.
 
-If recognising where these patterns come from feels relevant, [this piece on what we carry without choosing to](/blog/on-carrying-things-that-arent-yours) is connected to this work. And [here's what actually happens in a first session](/blog/what-actually-happens-in-the-first-session) if you're wondering how to begin.
+If recognising where these patterns come from feels relevant, [this piece on what we carry without choosing to](/blog/on-carrying-things-that-arent-yours) is connected to this work. And [here's what actually happens in a first session](/first-therapy-session) if you're wondering how to begin.
 
 ---
 

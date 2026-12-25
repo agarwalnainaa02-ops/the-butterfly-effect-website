@@ -1,4 +1,5 @@
 import Head from "next/head";
+import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Navbar from "../src/components/Navbar";
@@ -20,7 +21,20 @@ const faqs = [
   },
   {
     q: "Is everything confidential?",
-    a: "Yes. Details of your sessions are confidential, and the few limits to that, such as serious risk of harm or a legal requirement, are explained in the consent form you'll receive before we begin. We'll go through it together.",
+    a: "We go over confidentiality during the discovery call, and it's in the consent form you sign before your first session.",
+    node: (
+      <>
+        We go over confidentiality during the discovery call, and it&rsquo;s in the consent form
+        you sign before{" "}
+        <Link
+          href="/first-therapy-session"
+          style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
+        >
+          your first session
+        </Link>
+        .
+      </>
+    ),
   },
   {
     q: "How often should we meet?",
@@ -32,7 +46,7 @@ const faqs = [
   },
   {
     q: "What if it's not the right fit?",
-    a: "That's okay. The free 15-minute intro call is there for exactly this. You can also pause or end at any point, ideally after talking it through, and I'm happy to point you to other support.",
+    a: "That's okay. The free 15-minute discovery call is there for exactly this. You can also pause or end at any point, ideally after talking it through, and I'm happy to point you to other support.",
   },
 ];
 
@@ -55,7 +69,7 @@ const breadcrumb = {
   ],
 };
 
-const FaqItem = ({ q, a, index, open, onToggle }) => (
+const FaqItem = ({ q, a, node, index, open, onToggle }) => (
   <div className="border-t" style={{ borderColor: "rgba(47, 35, 35, 0.14)" }}>
     <button
       onClick={onToggle}
@@ -98,7 +112,7 @@ const FaqItem = ({ q, a, index, open, onToggle }) => (
             className="pb-10 max-w-3xl text-lg leading-relaxed"
             style={{ color: "var(--tbe-dark-brown)", opacity: 0.88 }}
           >
-            {a}
+            {node || a}
           </p>
         </motion.div>
       )}
@@ -177,6 +191,7 @@ export default function FAQ() {
                   key={f.q}
                   q={f.q}
                   a={f.a}
+                  node={f.node}
                   index={i}
                   open={openIdx === i}
                   onToggle={() => setOpenIdx(openIdx === i ? -1 : i)}
