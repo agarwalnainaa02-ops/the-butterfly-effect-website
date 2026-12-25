@@ -333,7 +333,7 @@ export default function QuestionsToAskBeforeMarriage() {
             <p>You are allowed to take the time to work out what you feel.</p>
             <p>
               If you tend to get attached to people quickly,{" "}
-              <Link href="/blog/why-do-i-get-attached-so-quickly">Why Do I Get Attached to People So Quickly?</Link>{" "}
+              <Link href="/blog/why-do-i-get-attached-so-quickly">Why Do I Get Attached to People So Easily?</Link>{" "}
               might also help.
             </p>
 

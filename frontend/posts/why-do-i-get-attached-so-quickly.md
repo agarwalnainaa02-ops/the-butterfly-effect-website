@@ -1,5 +1,5 @@
 ---
-title: "Why Do I Get Attached to People So Quickly?"
+title: "Why Do I Get Attached to People So Easily?"
 date: "2026-10-26"
-excerpt: "Do you get attached quickly, overthink their messages or feel anxious when they pull away? Understand the possible reasons and what can help."
+excerpt: "Getting attached fast and overthinking every reply? Here's why it happens and how to slow down."
 ---

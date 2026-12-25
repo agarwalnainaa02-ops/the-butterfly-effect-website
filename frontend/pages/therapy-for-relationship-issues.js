@@ -789,7 +789,7 @@ export default function TherapyForRelationshipIssues() {
                   className="font-display text-lg transition-colors duration-500"
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
-                  Why Do I Get Attached So Quickly? &rarr;
+                  Why Do I Get Attached to People So Easily? &rarr;
                 </Link>
               </li>
               <li>
@@ -808,15 +808,6 @@ export default function TherapyForRelationshipIssues() {
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
                   Things It&rsquo;s Okay to Want in a Marriage &rarr;
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/blog/anxious-attachment-what-it-is-why-it-happens"
-                  className="font-display text-lg transition-colors duration-500"
-                  style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
-                >
-                  Anxious Attachment: What It Is, Why It Happens, and What Changes in Therapy &rarr;
                 </Link>
               </li>
               <li>
