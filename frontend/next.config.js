@@ -28,6 +28,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/blog/anxious-attachment-what-it-is-why-it-happens",
+        destination: "/blog/why-do-i-get-attached-so-quickly",
+        permanent: true,
+      },
+      {
         source: "/blog/what-actually-happens-in-the-first-session",
         destination: "/first-therapy-session",
         permanent: true,

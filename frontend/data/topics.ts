@@ -259,10 +259,10 @@ export const topics: Topic[] = [
               "Giving a little more than you should, in small ways, and where you end up in the process.",
           },
           {
-            slug: "anxious-attachment-what-it-is-why-it-happens",
-            title: "Anxious Attachment: What It Is, Why It Happens, and What Changes in Therapy",
+            slug: "why-do-i-get-attached-so-quickly",
+            title: "Why Do I Get Attached to People So Easily?",
             description:
-              "Relief at a text reply, the drop when someone goes quiet, and what changes in therapy.",
+              "Getting attached fast and overthinking every reply? Here's why it happens and how to slow down.",
           },
         ],
       },
