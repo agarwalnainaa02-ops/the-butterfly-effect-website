@@ -93,3 +93,5 @@ A part of me still believes that if I was loved the way I want to be loved —
 in a way that is steady, obvious, and doesn't make me question my place —
 
 something in me would finally just… *rest*.
+
+*Related reading: [Who am I if I'm not chosen?](/blog/who-am-i-if-im-not-chosen)*

@@ -117,3 +117,5 @@ Other nights, I'd close it, switch on the AC, and watch the same shows I've alwa
 And somehow, even that would feel okay.
 
 Because I think I would be happier there.
+
+*Related reading: [Why it's important to have an inner dialogue that's louder than the voices around you](/blog/why-its-important-to-have-an-inner-dialogue)*

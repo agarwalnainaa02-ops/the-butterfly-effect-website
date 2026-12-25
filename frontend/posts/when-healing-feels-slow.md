@@ -34,6 +34,8 @@ Healing slowly doesn't mean you're failing at healing. It means you're doing it 
 
 If some of what feels slow connects to things you didn't quite choose to carry — patterns that came from much earlier — [that's what this piece explores](/blog/on-carrying-things-that-arent-yours). And if you're not yet sure what it even looks like to start, [here's what the first session actually involves](/first-therapy-session).
 
+*Related reading: [Feeling Empty Without a Reason: What Emotional Numbness Actually Means](/blog/feeling-empty-without-a-reason)*
+
 ---
 
 *If you're wondering whether therapy might be helpful for you — even if you're not sure what you'd say — feel free to reach out. Sometimes starting is just sending a message.*

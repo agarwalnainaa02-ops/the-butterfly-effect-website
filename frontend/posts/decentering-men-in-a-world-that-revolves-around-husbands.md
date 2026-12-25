@@ -107,3 +107,5 @@ And slowly, over time, that center becomes stronger.
 Strong enough that when someone enters your life, they are not becoming the main character of it.
 
 They are joining a life that already feels meaningful and fulfilling. Where they are adding to your life, not beginning it.
+
+*Related reading: [Room, just for me](/blog/room-just-for-me)*
