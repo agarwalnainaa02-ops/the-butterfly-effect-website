@@ -190,6 +190,85 @@ export const topics: Topic[] = [
     ],
   },
   {
+    slug: "self-worth-and-relationships",
+    navLabel: "Self-worth and relationships",
+    pageTitle: "Self-worth and relationships",
+    seoTitle: "Self-Worth and Relationships | The Butterfly Effect",
+    metaDescription:
+      "Reflections on self-worth and relationships: being chosen, people pleasing, anxious attachment, and staying yourself while you love someone.",
+    cardDescription: "Being chosen, people pleasing, and staying yourself in love.",
+    canonical: `${SITE_URL}/blog/topics/self-worth-and-relationships`,
+    introParagraphs: [
+      "A lot of us learn early to measure our worth by who chooses us, who needs us and how easy we are to be around. These are pieces I’ve written about that: being chosen, wanting to be loved properly, and staying yourself once someone is close.",
+      "Start with whichever title catches you. They don’t need to be read in order.",
+    ],
+    groups: [
+      {
+        heading: "Who you are on your own",
+        posts: [
+          {
+            slug: "why-its-important-to-have-an-inner-dialogue",
+            title:
+              "Why it's important to have an inner dialogue that's louder than the voices around you",
+            description:
+              "When everyone around you is certain who you should be, and you’re still working it out.",
+          },
+          {
+            slug: "people-pleasing-isnt-a-personality-trait",
+            title: "People Pleasing Isn't a Personality Trait — It's Something You Learned",
+            description:
+              "If you’ve always been “the easy one”, that might not just be who you are.",
+          },
+          {
+            slug: "room-just-for-me",
+            title: "Room, just for me",
+            description: "A small room, just enough for one, and the life around it.",
+          },
+        ],
+      },
+      {
+        heading: "Love and being chosen",
+        posts: [
+          {
+            slug: "who-am-i-if-im-not-chosen",
+            title: "Who am I if I'm not chosen?",
+            description:
+              "The uncomfortable question that shows up when someone doesn’t choose you.",
+          },
+          {
+            slug: "why-has-love-always-felt-like-the-answer",
+            title: "Why has love always felt like the answer for everything?",
+            description:
+              "Why so many problems seem to circle back to being loved properly.",
+          },
+          {
+            slug: "decentering-men-in-a-world-that-revolves-around-husbands",
+            title: "Decentering Men in a World That Revolves Around Husbands",
+            description:
+              "Why decentering men is more than a mindset shift in a culture like ours.",
+          },
+        ],
+      },
+      {
+        heading: "Staying yourself in close relationships",
+        posts: [
+          {
+            slug: "how-do-you-extend-yourself-without-overextending",
+            title: "How do you extend yourself without overextending?",
+            description:
+              "Giving a little more than you should, in small ways, and where you end up in the process.",
+          },
+          {
+            slug: "anxious-attachment-what-it-is-why-it-happens",
+            title: "Anxious Attachment: What It Is, Why It Happens, and What Changes in Therapy",
+            description:
+              "Relief at a text reply, the drop when someone goes quiet, and what changes in therapy.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "emotional-regulation",
     navLabel: "What even is emotional regulation?",
     pageTitle: "What even is emotional regulation?",

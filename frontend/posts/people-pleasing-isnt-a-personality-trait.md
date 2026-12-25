@@ -52,6 +52,8 @@ What most people find, on the other side of some of that work, is that the relat
 
 The roots of people pleasing are often the same roots as many other patterns — [things absorbed rather than consciously chosen](/blog/on-carrying-things-that-arent-yours). And if you're wondering whether the process of change is as slow as it sounds, [this is about what that actually looks like](/blog/when-healing-feels-slow).
 
+*Related reading: [How do you extend yourself without overextending?](/blog/how-do-you-extend-yourself-without-overextending)*
+
 ---
 
 *People pleasing, difficulty with needs and limits, and the patterns around self-expression are things I work with often. [Online therapy is available across India](/) — reach out if any of this resonates.*

@@ -500,6 +500,25 @@ export default function OverthinkingAtNight() {
               to learn more about how therapy may help you understand these patterns and respond to
               them differently.
             </p>
+            <p>
+              If the loops you&rsquo;re running at night feel like they&rsquo;re connected to older
+              patterns,{" "}
+              <Link
+                href="/blog/on-carrying-things-that-arent-yours"
+                style={{ color: "var(--tbe-deep-maroon)", textUnderlineOffset: "4px" }}
+              >
+                this piece on inherited ways of relating
+              </Link>{" "}
+              might be worth reading. And if you&rsquo;re wondering whether therapy might help
+              &mdash; but not sure what it even looks like to begin &mdash;{" "}
+              <Link
+                href="/first-therapy-session"
+                style={{ color: "var(--tbe-deep-maroon)", textUnderlineOffset: "4px" }}
+              >
+                here&rsquo;s what the first session actually involves
+              </Link>
+              .
+            </p>
           </motion.div>
 
           <BookingBox section="blog - overthinking at night" />

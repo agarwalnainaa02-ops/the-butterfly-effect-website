@@ -163,3 +163,5 @@ But it's also more stable.
 And maybe that's the real shift.
 
 From *Who is choosing me?* to *Who am I, even when no one is?*
+
+*Related reading: [Why has love always felt like the answer for everything?](/blog/why-has-love-always-felt-like-the-answer)*

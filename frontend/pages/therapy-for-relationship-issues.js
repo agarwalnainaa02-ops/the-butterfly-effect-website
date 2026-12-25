@@ -810,6 +810,24 @@ export default function TherapyForRelationshipIssues() {
                   Things It&rsquo;s Okay to Want in a Marriage &rarr;
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/blog/anxious-attachment-what-it-is-why-it-happens"
+                  className="font-display text-lg transition-colors duration-500"
+                  style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
+                >
+                  Anxious Attachment: What It Is, Why It Happens, and What Changes in Therapy &rarr;
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/blog/why-has-love-always-felt-like-the-answer"
+                  className="font-display text-lg transition-colors duration-500"
+                  style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
+                >
+                  Why Has Love Always Felt Like the Answer for Everything? &rarr;
+                </Link>
+              </li>
             </ul>
           </section>
 

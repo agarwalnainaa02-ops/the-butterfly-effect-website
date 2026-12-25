@@ -338,7 +338,18 @@ export default function Home({ latestPosts }) {
                   { k: "Fee", v: "From ₹1,000 per session" },
                   { k: "Discovery call", v: "Free 15-minute discovery call" },
                   { k: "Languages", v: "Hindi and English" },
-                  { k: "Format", v: "Online video call, across India" },
+                  {
+                    k: "Format",
+                    v: (
+                      <Link
+                        href="/online-therapy-india"
+                        className="underline"
+                        style={{ textUnderlineOffset: "4px", textDecorationColor: "rgba(121, 2, 8, 0.35)" }}
+                      >
+                        Online video call, across India
+                      </Link>
+                    ),
+                  },
                 ].map((f) => (
                   <div
                     key={f.k}
@@ -408,6 +419,23 @@ export default function Home({ latestPosts }) {
                   }}
                 >
                   Thinking about marriage? Start here →
+                </Link>
+              </p>
+
+              <p style={{ marginBottom: "1.5rem" }}>
+                <Link
+                  href="/blog/topics/self-worth-and-relationships"
+                  style={{
+                    fontFamily: "'EB Garamond', serif",
+                    fontSize: "0.9rem",
+                    letterSpacing: "0.18em",
+                    color: "var(--tbe-warm-brown)",
+                    textDecoration: "none",
+                    borderBottom: "1px solid rgba(121, 2, 8, 0.35)",
+                    paddingBottom: "2px",
+                  }}
+                >
+                  On self-worth and relationships →
                 </Link>
               </p>
 

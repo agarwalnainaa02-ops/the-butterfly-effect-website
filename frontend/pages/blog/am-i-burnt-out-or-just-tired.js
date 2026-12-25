@@ -482,6 +482,23 @@ export default function BurntOutOrJustTired() {
               </Link>{" "}
               may be a useful place to learn more about support available through therapy.
             </p>
+            <p>
+              If what&rsquo;s underneath the burnout feels connected to older, quieter patterns,{" "}
+              <Link
+                href="/blog/on-carrying-things-that-arent-yours"
+                style={{ color: "var(--tbe-deep-maroon)", textUnderlineOffset: "4px" }}
+              >
+                this piece on what we inherit without choosing to
+              </Link>{" "}
+              is relevant. And if you&rsquo;ve been sitting with whether to reach out,{" "}
+              <Link
+                href="/first-therapy-session"
+                style={{ color: "var(--tbe-deep-maroon)", textUnderlineOffset: "4px" }}
+              >
+                here&rsquo;s what starting actually looks like
+              </Link>
+              .
+            </p>
           </motion.div>
 
           <BookingBox section="blog - burnout or tired" />

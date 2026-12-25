@@ -6,6 +6,7 @@ import { WA_URL, trackWhatsApp } from "../utils/booking";
 const NAV_LINKS = [
   { label: "About", href: "/about" },
   { label: "How I Work", href: "/how-i-work" },
+  { label: "Online Therapy", href: "/online-therapy-india" },
   { label: "Fees & Booking", href: "/fees-and-booking" },
   { label: "FAQ", href: "/faq" },
   { label: "Blog", href: "/blog" },
@@ -107,13 +108,13 @@ const Navbar = ({ visible = true }) => {
           </Link>
 
           {/* Desktop nav links */}
-          <div className="hidden md:flex items-center gap-10">
+          <div className="hidden lg:flex items-center gap-6 xl:gap-10">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 data-testid={`nav-link-${link.label.toLowerCase()}`}
-                className="text-[13px] tracking-[0.28em] uppercase transition-colors duration-500"
+                className="text-[13px] tracking-[0.2em] xl:tracking-[0.28em] uppercase whitespace-nowrap transition-colors duration-500"
                 style={{
                   fontFamily: "'EB Garamond', serif",
                   color: "var(--tbe-dark-brown)",
@@ -153,7 +154,7 @@ const Navbar = ({ visible = true }) => {
 
             {/* Hamburger — mobile only */}
             <button
-              className="md:hidden flex flex-col justify-center items-center w-8 h-8 gap-[5px]"
+              className="lg:hidden flex flex-col justify-center items-center w-8 h-8 gap-[5px]"
               onClick={() => setMenuOpen((v) => !v)}
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
@@ -207,7 +208,7 @@ const Navbar = ({ visible = true }) => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4 }}
-            className="fixed inset-0 z-30 flex flex-col md:hidden"
+            className="fixed inset-0 z-30 flex flex-col lg:hidden"
             style={{
               background: "linear-gradient(160deg, #49050c 0%, #2f2323 100%)",
               paddingTop: "100px",

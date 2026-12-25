@@ -129,3 +129,5 @@ Maybe it's just learning how to stay present with someone else without quietly l
 That feels like harder work than it sounds.
 
 But I think it's the only kind that actually holds.
+
+*Related reading: [People Pleasing Isn't a Personality Trait — It's Something You Learned](/blog/people-pleasing-isnt-a-personality-trait)*
