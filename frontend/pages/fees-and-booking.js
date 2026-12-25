@@ -11,14 +11,26 @@ const SITE_URL = "https://www.thebutterflyeffecttherapy.com";
 
 const fees = [
   { k: "Fee", v: "Starting from ₹1,000 per session" },
-  { k: "Intro call", v: "Free 15-minute intro call to see if we're a good fit" },
+  { k: "Discovery call", v: "Free 15-minute discovery call to see if we're a good fit" },
   { k: "Languages", v: "Hindi and English" },
   { k: "Format", v: "Online video call, across India" },
   { k: "Duration", v: "50–60 minutes" },
   { k: "Booking", v: "Message me on WhatsApp. After that, I'll share a short intake form." },
   {
     k: "Confidentiality",
-    v: "A private, respectful space where your experiences are held with care. We'll go over how confidentiality works together in our first session.",
+    v: (
+      <>
+        We go over confidentiality during the discovery call, and it&rsquo;s in the consent form
+        you sign before{" "}
+        <Link
+          href="/first-therapy-session"
+          style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
+        >
+          your first session
+        </Link>
+        .
+      </>
+    ),
   },
 ];
 
@@ -43,14 +55,14 @@ export default function FeesAndBooking() {
         <title>Fees &amp; Booking | Online Therapy in India | Naina Agarwal</title>
         <meta
           name="description"
-          content="Sessions start from ₹1,000. Free 15-minute intro call. Hindi and English, online across India. Book on WhatsApp."
+          content="Sessions start from ₹1,000. Free 15-minute discovery call. Hindi and English, online across India. Book on WhatsApp."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={`${SITE_URL}/fees-and-booking`} />
         <meta property="og:title" content="Fees & Booking | Online Therapy in India | Naina Agarwal" />
         <meta
           property="og:description"
-          content="Sessions start from ₹1,000. Free 15-minute intro call. Hindi and English, online across India. Book on WhatsApp."
+          content="Sessions start from ₹1,000. Free 15-minute discovery call. Hindi and English, online across India. Book on WhatsApp."
         />
         <meta property="og:url" content={`${SITE_URL}/fees-and-booking`} />
         <meta property="og:type" content="website" />
@@ -62,7 +74,7 @@ export default function FeesAndBooking() {
         <meta name="twitter:title" content="Fees & Booking | Online Therapy in India | Naina Agarwal" />
         <meta
           name="twitter:description"
-          content="Sessions start from ₹1,000. Free 15-minute intro call. Hindi and English, online across India. Book on WhatsApp."
+          content="Sessions start from ₹1,000. Free 15-minute discovery call. Hindi and English, online across India. Book on WhatsApp."
         />
         <meta
           name="twitter:image"
@@ -157,6 +169,23 @@ export default function FeesAndBooking() {
                 style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "3px" }}
               >
                 How I work →
+              </Link>
+            </p>
+
+            <p
+              className="mt-4 text-base"
+              style={{
+                color: "var(--tbe-dark-brown)",
+                opacity: 0.6,
+                fontFamily: "'EB Garamond', serif",
+              }}
+            >
+              What to expect:{" "}
+              <Link
+                href="/first-therapy-session"
+                style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "3px" }}
+              >
+                Your first therapy session →
               </Link>
             </p>
           </section>

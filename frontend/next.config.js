@@ -27,6 +27,11 @@ const nextConfig = {
         destination: "/blog/topics/:slug*",
         permanent: true,
       },
+      {
+        source: "/blog/what-actually-happens-in-the-first-session",
+        destination: "/first-therapy-session",
+        permanent: true,
+      },
     ];
   },
 

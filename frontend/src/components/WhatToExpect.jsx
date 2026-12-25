@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { WA_URL, trackWhatsApp } from "../utils/booking";
 
@@ -13,16 +14,33 @@ const whatCounts = {
   text: "The first time you notice the urge before you act on it. Saying something honest and not immediately taking it back. Choosing rest without running a quiet justification in your head. That pause matters.",
 };
 
+const inlineLink = { color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" };
+
 const fees = [
   { k: "Fee", v: "Starting from ₹1,000 per session" },
-  { k: "Intro call", v: "Free 15-minute intro call to see if we're a good fit" },
+  {
+    k: "First session",
+    v: (
+      <Link href="/first-therapy-session" style={inlineLink}>
+        How booking and your first session work →
+      </Link>
+    ),
+  },
   { k: "Languages", v: "Hindi and English" },
   { k: "Format", v: "Online video call, across India" },
   { k: "Duration", v: "50–60 minutes" },
-  { k: "Booking", v: "Message me on WhatsApp. After that, I'll share a short intake form." },
   {
     k: "Confidentiality",
-    v: "A private, respectful space where your experiences are held with care. We'll go over how confidentiality works together in our first session.",
+    v: (
+      <>
+        We go over confidentiality during the discovery call, and it&rsquo;s in the consent form
+        you sign before{" "}
+        <Link href="/first-therapy-session" style={inlineLink}>
+          your first session
+        </Link>
+        .
+      </>
+    ),
   },
 ];
 

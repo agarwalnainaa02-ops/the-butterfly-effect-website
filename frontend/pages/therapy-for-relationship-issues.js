@@ -831,7 +831,7 @@ export default function TherapyForRelationshipIssues() {
                 <li><strong>Availability:</strong> Across India</li>
                 <li><strong>Languages:</strong> Hindi and English</li>
                 <li><strong>Fees:</strong> Starting at &#8377;1,000 per session</li>
-                <li><strong>First step:</strong> A free 15-minute introductory call</li>
+                <li><strong>First step:</strong> A free 15-minute discovery call</li>
               </ul>
               <div className="flex flex-col items-start gap-3">
                 <a

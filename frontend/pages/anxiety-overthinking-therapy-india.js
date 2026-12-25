@@ -31,7 +31,7 @@ const faqs = [
     a: [
       "Online therapy can be a helpful option for many people experiencing anxiety. It provides an opportunity to understand your difficulties, work on unhelpful patterns, and develop different ways of responding to anxious thoughts and feelings.",
       "You can attend sessions from a private, comfortable space without having to travel to a clinic.",
-      "Whether online therapy is appropriate for you depends on your individual needs and the level of support you’re looking for. If you’re unsure, we can discuss this during the introductory call.",
+      "Whether online therapy is appropriate for you depends on your individual needs and the level of support you’re looking for. If you’re unsure, we can discuss this during the discovery call.",
     ],
   },
   {
@@ -80,7 +80,7 @@ const faqs = [
       "It can be frustrating to put time and effort into therapy and still feel stuck.",
       "There can be several reasons for this. Your goals might not have been clear, the approach might not have suited your needs, or there might have been difficulties in the therapeutic relationship. Sometimes, progress also takes longer than expected.",
       "It doesn’t automatically mean therapy can’t help you. It may be worth understanding what didn’t work previously and what you’d want to be different this time.",
-      "We can discuss your previous experiences during the introductory call and consider whether working together would be appropriate.",
+      "We can discuss your previous experiences during the discovery call and consider whether working together would be appropriate.",
     ],
   },
 ];
@@ -159,7 +159,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
         <title>Online Therapy for Anxiety &amp; Overthinking | Naina Agarwal</title>
         <meta
           name="description"
-          content="Online therapy and counselling for anxiety and overthinking across India. Video sessions in Hindi and English with Naina Agarwal. Free 15-minute intro call."
+          content="Online therapy and counselling for anxiety and overthinking across India. Video sessions in Hindi and English with Naina Agarwal. Free 15-minute discovery call."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={PAGE_URL} />
@@ -167,7 +167,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
         <meta property="og:title" content="Online Therapy for Anxiety &amp; Overthinking | Naina Agarwal" />
         <meta
           property="og:description"
-          content="Online therapy and counselling for anxiety and overthinking across India. Video sessions in Hindi and English with Naina Agarwal. Free 15-minute intro call."
+          content="Online therapy and counselling for anxiety and overthinking across India. Video sessions in Hindi and English with Naina Agarwal. Free 15-minute discovery call."
         />
         <meta property="og:url" content={PAGE_URL} />
         <meta property="og:type" content="website" />
@@ -180,7 +180,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
         <meta name="twitter:title" content="Online Therapy for Anxiety &amp; Overthinking | Naina Agarwal" />
         <meta
           name="twitter:description"
-          content="Online therapy and counselling for anxiety and overthinking across India. Video sessions in Hindi and English with Naina Agarwal. Free 15-minute intro call."
+          content="Online therapy and counselling for anxiety and overthinking across India. Video sessions in Hindi and English with Naina Agarwal. Free 15-minute discovery call."
         />
         <meta
           name="twitter:image"
@@ -521,11 +521,11 @@ export default function AnxietyOverthinkingTherapyIndia() {
                 <li><strong>Session duration:</strong> 50&ndash;60 minutes</li>
                 <li><strong>Languages:</strong> English and Hindi</li>
                 <li><strong>Fees:</strong> Starting at &#8377;1,000 per session</li>
-                <li><strong>First step:</strong> A free 15-minute introductory call</li>
+                <li><strong>First step:</strong> A free 15-minute discovery call</li>
               </ul>
               <div className="space-y-6 max-w-2xl mb-10" style={bodyStyle}>
                 <p>
-                  The introductory call is an opportunity to briefly discuss what&rsquo;s bringing you to therapy, what you&rsquo;re looking for, and whether working together seems like a good fit.
+                  The discovery call is an opportunity to briefly discuss what&rsquo;s bringing you to therapy, what you&rsquo;re looking for, and whether working together seems like a good fit.
                 </p>
                 <p>
                   You don&rsquo;t need to have a clear explanation for everything you&rsquo;re experiencing. And you don&rsquo;t have to commit to ongoing sessions during the call.
@@ -540,7 +540,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
                   className="btn-primary"
                   style={{ textDecoration: "none" }}
                 >
-                  Book Your Free Introductory Call →
+                  Book Your Free Discovery Call →
                 </a>
                 <p
                   className="text-sm"

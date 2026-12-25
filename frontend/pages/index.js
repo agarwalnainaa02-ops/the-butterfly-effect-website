@@ -336,7 +336,7 @@ export default function Home({ latestPosts }) {
               <dl className="space-y-0">
                 {[
                   { k: "Fee", v: "From ₹1,000 per session" },
-                  { k: "Intro call", v: "Free 15-minute intro call" },
+                  { k: "Discovery call", v: "Free 15-minute discovery call" },
                   { k: "Languages", v: "Hindi and English" },
                   { k: "Format", v: "Online video call, across India" },
                 ].map((f) => (

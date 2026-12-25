@@ -361,7 +361,7 @@ export default function OnlineTherapyIndia() {
                   </Link>
                   )
                 </li>
-                <li><strong>First step:</strong> A free 15-minute introductory call</li>
+                <li><strong>First step:</strong> A free 15-minute discovery call</li>
               </ul>
             </motion.div>
           </motion.section>

@@ -40,7 +40,7 @@ But if the overthinking is chronic — if it's been months, if it's affecting yo
 
 That's a different kind of work. And it's not work you have to do alone.
 
-If the loops you're running at night feel like they're connected to older patterns, [this piece on inherited ways of relating](/blog/on-carrying-things-that-arent-yours) might be worth reading. And if you're wondering whether therapy might help — but not sure what it even looks like to begin — [here's what the first session actually involves](/blog/what-actually-happens-in-the-first-session).
+If the loops you're running at night feel like they're connected to older patterns, [this piece on inherited ways of relating](/blog/on-carrying-things-that-arent-yours) might be worth reading. And if you're wondering whether therapy might help — but not sure what it even looks like to begin — [here's what the first session actually involves](/first-therapy-session).
 
 ---
 
