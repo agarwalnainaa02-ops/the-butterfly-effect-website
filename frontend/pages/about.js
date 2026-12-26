@@ -22,28 +22,28 @@ export default function About() {
   return (
     <>
       <Head>
-        <title>About Naina Agarwal | Online Therapist in India</title>
+        <title>About Naina Agarwal | Therapist &amp; Counsellor, India</title>
         <meta
           name="description"
-          content="Meet Naina Agarwal, a Hyderabad-based mental health practitioner offering online therapy and counselling across India in Hindi and English."
+          content="Meet Naina Agarwal, a mental health practitioner offering online therapy across India in Hindi and English. From ₹1,000, with a free 15-minute call."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={`${SITE_URL}/about`} />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="About Naina Agarwal | Online Therapist in India" />
+        <meta property="og:title" content="About Naina Agarwal | Therapist &amp; Counsellor, India" />
         <meta
           property="og:description"
-          content="Meet Naina Agarwal, a Hyderabad-based mental health practitioner offering online therapy and counselling across India in Hindi and English."
+          content="Meet Naina Agarwal, a mental health practitioner offering online therapy across India in Hindi and English. From ₹1,000, with a free 15-minute call."
         />
         <meta property="og:url" content={`${SITE_URL}/about`} />
         <meta
           property="og:image"
           content={`${SITE_URL}/api/og?title=About+Naina+Agarwal&sub=Mental+Health+Practitioner`}
         />
-        <meta name="twitter:title" content="About Naina Agarwal | Online Therapist in India" />
+        <meta name="twitter:title" content="About Naina Agarwal | Therapist &amp; Counsellor, India" />
         <meta
           name="twitter:description"
-          content="Meet Naina Agarwal, a Hyderabad-based mental health practitioner offering online therapy and counselling across India in Hindi and English."
+          content="Meet Naina Agarwal, a mental health practitioner offering online therapy across India in Hindi and English. From ₹1,000, with a free 15-minute call."
         />
         <meta
           name="twitter:image"

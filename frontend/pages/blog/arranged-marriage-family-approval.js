@@ -14,7 +14,7 @@ const blogPostingSchema = {
   "@type": "BlogPosting",
   headline: "Your Parents Approve. But Do You?",
   description:
-    "Your family approves of the match, but are you ready to say yes? Explore family pressure, personal choice, compatibility and consent in arranged marriage.",
+    "Saying yes because you want to, or because your family does? Questions to ask yourself before agreeing to an arranged match.",
   datePublished: "2026-10-26",
   url: POST_URL,
   mainEntityOfPage: { "@type": "WebPage", "@id": POST_URL },
@@ -51,10 +51,10 @@ export default function ArrangedMarriageFamilyApproval() {
   return (
     <>
       <Head>
-        <title>Arranged Marriage: How to Know If You Want to Say Yes</title>
+        <title>Arranged Marriage: Your Parents Approve. But Do You?</title>
         <meta
           name="description"
-          content="Your family approves of the match, but are you ready to say yes? Explore family pressure, personal choice, compatibility and consent in arranged marriage."
+          content="Saying yes because you want to, or because your family does? Questions to ask yourself before agreeing to an arranged match."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={POST_URL} />
@@ -62,11 +62,11 @@ export default function ArrangedMarriageFamilyApproval() {
         <meta property="og:type" content="article" />
         <meta
           property="og:title"
-          content="Arranged Marriage: How to Know If You Want to Say Yes"
+          content="Arranged Marriage: Your Parents Approve. But Do You?"
         />
         <meta
           property="og:description"
-          content="Your family approves of the match, but are you ready to say yes? Explore family pressure, personal choice, compatibility and consent in arranged marriage."
+          content="Saying yes because you want to, or because your family does? Questions to ask yourself before agreeing to an arranged match."
         />
         <meta property="og:url" content={POST_URL} />
         <meta property="article:published_time" content="2026-10-26" />
@@ -79,11 +79,11 @@ export default function ArrangedMarriageFamilyApproval() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Arranged Marriage: How to Know If You Want to Say Yes"
+          content="Arranged Marriage: Your Parents Approve. But Do You?"
         />
         <meta
           name="twitter:description"
-          content="Your family approves of the match, but are you ready to say yes? Explore family pressure, personal choice, compatibility and consent in arranged marriage."
+          content="Saying yes because you want to, or because your family does? Questions to ask yourself before agreeing to an arranged match."
         />
         <meta
           name="twitter:image"
