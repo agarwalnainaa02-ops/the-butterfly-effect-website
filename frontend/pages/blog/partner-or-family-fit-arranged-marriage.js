@@ -15,7 +15,7 @@ const blogPostingSchema = {
   headline:
     "Are You Looking for a Partner—or Someone Who Fits Into Your Family?",
   description:
-    "In an arranged marriage, are you choosing a partner or someone who fits your family? Explore compatibility, adjustment, family roles and consent.",
+    "Fitting into their family isn't the same as being compatible with your partner. Questions on roles, adjustment and consent before you say yes.",
   datePublished: "2026-10-26",
   url: POST_URL,
   mainEntityOfPage: { "@type": "WebPage", "@id": POST_URL },

@@ -14,7 +14,7 @@ const blogPostingSchema = {
   "@type": "BlogPosting",
   headline: "Your Parents Approve. But Do You?",
   description:
-    "Your family approves of the match, but are you ready to say yes? Explore family pressure, personal choice, compatibility and consent in arranged marriage.",
+    "Saying yes because you want to, or because your family does? Questions to ask yourself before agreeing to an arranged match.",
   datePublished: "2026-10-26",
   url: POST_URL,
   mainEntityOfPage: { "@type": "WebPage", "@id": POST_URL },

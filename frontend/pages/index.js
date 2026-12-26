@@ -28,7 +28,7 @@ const websiteSchema = {
   name: "The Butterfly Effect",
   url: SITE_URL,
   description:
-    "Online therapy and counselling in India by Naina Agarwal, Mental Health Practitioner.",
+    "Online therapy in Hindi and English with Naina Agarwal. Help with anxiety, overthinking, relationships and family pressure. Free 15-minute first call.",
 };
 
 const localBusinessSchema = {

@@ -14,7 +14,7 @@ const blogPostingSchema = {
   "@type": "BlogPosting",
   headline: "Why Do I Get Attached to People So Easily?",
   description:
-    "Getting attached fast and overthinking every reply? Here's why it happens and how to slow down.",
+    "Getting attached fast and overthinking every text? A therapist on why it happens, and how to slow down without shutting people out.",
   datePublished: "2026-10-26",
   url: POST_URL,
   mainEntityOfPage: { "@type": "WebPage", "@id": POST_URL },
