@@ -120,19 +120,19 @@ export default function Home({ latestPosts }) {
   return (
     <>
       <Head>
-        <title>Online Therapist in India | Naina Agarwal, Counsellor</title>
+        <title>Naina Agarwal | Online Therapist &amp; Counsellor in India</title>
         <meta
           name="description"
-          content="Online therapist &amp; counsellor in India, based in Hyderabad. Support for anxiety, overthinking, relationships and burnout. Book on WhatsApp."
+          content="Online therapy in Hindi and English with Naina Agarwal. Help with anxiety, overthinking, relationships and family pressure. Free 15-minute first call."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={`${SITE_URL}/`} />
 
         {/* Open Graph */}
-        <meta property="og:title" content="Online Therapist in India | Naina Agarwal, Counsellor" />
+        <meta property="og:title" content="Naina Agarwal | Online Therapist &amp; Counsellor in India" />
         <meta
           property="og:description"
-          content="Online therapist &amp; counsellor in India, based in Hyderabad. Support for anxiety, overthinking, relationships and burnout. Book on WhatsApp."
+          content="Online therapy in Hindi and English with Naina Agarwal. Help with anxiety, overthinking, relationships and family pressure. Free 15-minute first call."
         />
         <meta property="og:url" content={`${SITE_URL}/`} />
         <meta property="og:type" content="website" />
@@ -146,10 +146,10 @@ export default function Home({ latestPosts }) {
         />
 
         {/* Twitter */}
-        <meta name="twitter:title" content="Online Therapist in India | Naina Agarwal, Counsellor" />
+        <meta name="twitter:title" content="Naina Agarwal | Online Therapist &amp; Counsellor in India" />
         <meta
           name="twitter:description"
-          content="Online therapist &amp; counsellor in India, based in Hyderabad. Support for anxiety, overthinking, relationships and burnout. Book on WhatsApp."
+          content="Online therapy in Hindi and English with Naina Agarwal. Help with anxiety, overthinking, relationships and family pressure. Free 15-minute first call."
         />
 
         {/* JSON-LD */}

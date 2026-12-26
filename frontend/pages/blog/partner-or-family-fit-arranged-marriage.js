@@ -52,10 +52,10 @@ export default function PartnerOrFamilyFitArrangedMarriage() {
   return (
     <>
       <Head>
-        <title>Arranged Marriage: Looking for a Partner or a Family Fit?</title>
+        <title>Arranged Marriage: Choosing a Partner or a Family Fit?</title>
         <meta
           name="description"
-          content="In an arranged marriage, are you choosing a partner or someone who fits your family? Explore compatibility, adjustment, family roles and consent."
+          content="Fitting into their family isn't the same as being compatible with your partner. Questions on roles, adjustment and consent before you say yes."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={POST_URL} />
@@ -63,11 +63,11 @@ export default function PartnerOrFamilyFitArrangedMarriage() {
         <meta property="og:type" content="article" />
         <meta
           property="og:title"
-          content="Arranged Marriage: Looking for a Partner or a Family Fit?"
+          content="Arranged Marriage: Choosing a Partner or a Family Fit?"
         />
         <meta
           property="og:description"
-          content="In an arranged marriage, are you choosing a partner or someone who fits your family? Explore compatibility, adjustment, family roles and consent."
+          content="Fitting into their family isn't the same as being compatible with your partner. Questions on roles, adjustment and consent before you say yes."
         />
         <meta property="og:url" content={POST_URL} />
         <meta property="article:published_time" content="2026-10-26" />
@@ -80,11 +80,11 @@ export default function PartnerOrFamilyFitArrangedMarriage() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Arranged Marriage: Looking for a Partner or a Family Fit?"
+          content="Arranged Marriage: Choosing a Partner or a Family Fit?"
         />
         <meta
           name="twitter:description"
-          content="In an arranged marriage, are you choosing a partner or someone who fits your family? Explore compatibility, adjustment, family roles and consent."
+          content="Fitting into their family isn't the same as being compatible with your partner. Questions on roles, adjustment and consent before you say yes."
         />
         <meta
           name="twitter:image"

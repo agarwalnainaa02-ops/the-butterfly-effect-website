@@ -51,10 +51,10 @@ export default function WhyDoIGetAttachedSoQuickly() {
   return (
     <>
       <Head>
-        <title>Why Do I Get Attached to People So Easily? | Naina Agarwal</title>
+        <title>Why Do I Get Attached So Easily? A Therapist Explains</title>
         <meta
           name="description"
-          content="Getting attached fast and overthinking every reply? Here's why it happens and how to slow down."
+          content="Getting attached fast and overthinking every text? A therapist on why it happens, and how to slow down without shutting people out."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="canonical" href={POST_URL} />
@@ -62,11 +62,11 @@ export default function WhyDoIGetAttachedSoQuickly() {
         <meta property="og:type" content="article" />
         <meta
           property="og:title"
-          content="Why Do I Get Attached to People So Easily? | Naina Agarwal"
+          content="Why Do I Get Attached So Easily? A Therapist Explains"
         />
         <meta
           property="og:description"
-          content="Getting attached fast and overthinking every reply? Here's why it happens and how to slow down."
+          content="Getting attached fast and overthinking every text? A therapist on why it happens, and how to slow down without shutting people out."
         />
         <meta property="og:url" content={POST_URL} />
         <meta property="article:published_time" content="2026-10-26" />
@@ -79,11 +79,11 @@ export default function WhyDoIGetAttachedSoQuickly() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Why Do I Get Attached to People So Easily? | Naina Agarwal"
+          content="Why Do I Get Attached So Easily? A Therapist Explains"
         />
         <meta
           name="twitter:description"
-          content="Getting attached fast and overthinking every reply? Here's why it happens and how to slow down."
+          content="Getting attached fast and overthinking every text? A therapist on why it happens, and how to slow down without shutting people out."
         />
         <meta
           name="twitter:image"
