@@ -168,7 +168,7 @@ export default function FeesAndBooking() {
                 href="/how-i-work"
                 style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "3px" }}
               >
-                How I work →
+                How I work&nbsp;→
               </Link>
             </p>
 
@@ -185,7 +185,7 @@ export default function FeesAndBooking() {
                 href="/first-therapy-session"
                 style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "3px" }}
               >
-                Your first therapy session →
+                Your first therapy session&nbsp;→
               </Link>
             </p>
           </section>
@@ -204,14 +204,14 @@ export default function FeesAndBooking() {
                 className="btn-primary"
                 style={{ textDecoration: "none" }}
               >
-                Book a Session →
+                Book a Session&nbsp;→
               </a>
               <p
                 className="text-sm"
                 style={{
                   fontFamily: "'EB Garamond', serif",
                   color: "var(--tbe-dark-brown)",
-                  opacity: 0.55,
+                  opacity: 0.75,
                   letterSpacing: "0.03em",
                 }}
               >

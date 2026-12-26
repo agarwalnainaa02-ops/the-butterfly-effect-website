@@ -178,7 +178,7 @@ export default function Home({ latestPosts }) {
             className="relative max-w-7xl mx-auto px-6 md:px-12 py-20 md:py-28"
             style={{ borderTop: "1px solid rgba(47,35,35,0.08)" }}
           >
-            <div className="grid grid-cols-12 gap-y-10 md:gap-16 items-start">
+            <div className="grid grid-cols-12 gap-y-10 md:gap-y-16 md:gap-x-4 xl:gap-x-16 items-start">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -205,7 +205,7 @@ export default function Home({ latestPosts }) {
                     textDecoration: "none",
                   }}
                 >
-                  Read more about how I work ↓
+                  Read more about how I work&nbsp;↓
                 </Link>
               </motion.div>
 
@@ -223,7 +223,7 @@ export default function Home({ latestPosts }) {
                     >
                       <span
                         className="font-display italic shrink-0"
-                        style={{ color: "var(--tbe-dusty-coral)", fontSize: "1.2rem", minWidth: "2rem" }}
+                        style={{ color: "var(--tbe-muted-terracotta)", fontSize: "1.2rem", minWidth: "2rem" }}
                       >
                         {String(i + 1).padStart(2, "0")}
                       </span>
@@ -254,7 +254,7 @@ export default function Home({ latestPosts }) {
             className="relative max-w-7xl mx-auto px-6 md:px-12 py-20 md:py-28"
             style={{ borderTop: "1px solid rgba(47,35,35,0.08)" }}
           >
-            <div className="grid grid-cols-12 gap-y-10 md:gap-16 items-center">
+            <div className="grid grid-cols-12 gap-y-10 md:gap-y-16 md:gap-x-4 xl:gap-x-16 items-center">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -305,7 +305,7 @@ export default function Home({ latestPosts }) {
                     textDecoration: "none",
                   }}
                 >
-                  More about Naina ↓
+                  More about Naina&nbsp;↓
                 </Link>
               </motion.div>
             </div>
@@ -378,7 +378,7 @@ export default function Home({ latestPosts }) {
                   textDecoration: "none",
                 }}
               >
-                See full fees and booking info ↓
+                See full fees and booking info&nbsp;↓
               </Link>
             </motion.div>
           </section>
@@ -418,7 +418,7 @@ export default function Home({ latestPosts }) {
                     paddingBottom: "2px",
                   }}
                 >
-                  Thinking about marriage? Start here →
+                  Thinking about marriage? Start here&nbsp;→
                 </Link>
               </p>
 
@@ -435,7 +435,7 @@ export default function Home({ latestPosts }) {
                     paddingBottom: "2px",
                   }}
                 >
-                  On self-worth and relationships →
+                  On self-worth and relationships&nbsp;→
                 </Link>
               </p>
 
@@ -487,7 +487,7 @@ export default function Home({ latestPosts }) {
                     textDecoration: "none",
                   }}
                 >
-                  All posts →
+                  All posts&nbsp;→
                 </Link>
               </div>
             </section>

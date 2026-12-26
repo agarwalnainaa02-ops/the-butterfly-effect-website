@@ -351,7 +351,7 @@ export default function TherapyForRelationshipIssues() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.05 }}
               transition={{ duration: 1.2 }}
             >
               <h2
@@ -367,7 +367,7 @@ export default function TherapyForRelationshipIssues() {
                 <div>
                   <p
                     className="font-display italic"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
                   >
                     01.
                   </p>
@@ -405,7 +405,7 @@ export default function TherapyForRelationshipIssues() {
                 <div>
                   <p
                     className="font-display italic"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
                   >
                     02.
                   </p>
@@ -460,7 +460,7 @@ export default function TherapyForRelationshipIssues() {
                 <div>
                   <p
                     className="font-display italic"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
                   >
                     03.
                   </p>
@@ -507,7 +507,7 @@ export default function TherapyForRelationshipIssues() {
                 <div>
                   <p
                     className="font-display italic"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
                   >
                     04.
                   </p>
@@ -557,7 +557,7 @@ export default function TherapyForRelationshipIssues() {
                 <div>
                   <p
                     className="font-display italic"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
                   >
                     05.
                   </p>
@@ -602,7 +602,7 @@ export default function TherapyForRelationshipIssues() {
                 <div>
                   <p
                     className="font-display italic"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "0.9rem", marginBottom: "0.35rem" }}
                   >
                     06.
                   </p>
@@ -789,7 +789,7 @@ export default function TherapyForRelationshipIssues() {
                   className="font-display text-lg transition-colors duration-500"
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
-                  Why Do I Get Attached to People So Easily? &rarr;
+                  Why Do I Get Attached to People So Easily?&nbsp;&rarr;
                 </Link>
               </li>
               <li>
@@ -798,7 +798,7 @@ export default function TherapyForRelationshipIssues() {
                   className="font-display text-lg transition-colors duration-500"
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
-                  Why Do I Keep Explaining Myself to My Parents? &rarr;
+                  Why Do I Keep Explaining Myself to My Parents?&nbsp;&rarr;
                 </Link>
               </li>
               <li>
@@ -807,7 +807,7 @@ export default function TherapyForRelationshipIssues() {
                   className="font-display text-lg transition-colors duration-500"
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
-                  Things It&rsquo;s Okay to Want in a Marriage &rarr;
+                  Things It&rsquo;s Okay to Want in a Marriage&nbsp;&rarr;
                 </Link>
               </li>
               <li>
@@ -816,7 +816,7 @@ export default function TherapyForRelationshipIssues() {
                   className="font-display text-lg transition-colors duration-500"
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
-                  Why Has Love Always Felt Like the Answer for Everything? &rarr;
+                  Why Has Love Always Felt Like the Answer for Everything?&nbsp;&rarr;
                 </Link>
               </li>
             </ul>
@@ -851,7 +851,7 @@ export default function TherapyForRelationshipIssues() {
                   className="btn-primary"
                   style={{ textDecoration: "none" }}
                 >
-                  Book a Session &rarr;
+                  Book a Session&nbsp;&rarr;
                 </a>
                 <p
                   className="text-sm"

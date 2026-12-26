@@ -56,7 +56,7 @@ const LogoEntrance = ({ onComplete }) => {
             position: "fixed",
             inset: 0,
             zIndex: 100,
-            minHeight: "100dvh",
+            minHeight: "100svh",
             display: "flex",
             flexDirection: "column",
             alignItems: "center",

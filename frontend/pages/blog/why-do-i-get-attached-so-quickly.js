@@ -96,7 +96,7 @@ export default function WhyDoIGetAttachedSoQuickly() {
 
       <div
         style={{
-          minHeight: "100vh",
+          minHeight: "100svh",
           backgroundColor: "var(--tbe-cream)",
           overflowX: "hidden",
         }}
@@ -131,7 +131,7 @@ export default function WhyDoIGetAttachedSoQuickly() {
           <motion.p
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.1 }}
+            transition={{ duration: 1, delay: 0.05 }}
             style={{
               fontFamily: "'EB Garamond', serif",
               fontSize: "0.78rem",
@@ -164,7 +164,7 @@ export default function WhyDoIGetAttachedSoQuickly() {
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.35 }}
+            transition={{ duration: 1, delay: 0.15 }}
             style={{
               fontFamily: "'EB Garamond', serif",
               fontSize: "0.82rem",
@@ -180,7 +180,7 @@ export default function WhyDoIGetAttachedSoQuickly() {
           <motion.div
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
-            transition={{ duration: 0.9, delay: 0.5 }}
+            transition={{ duration: 0.9, delay: 0.25 }}
             style={{
               height: "1px",
               background: "rgba(47,35,35,0.18)",
@@ -193,7 +193,7 @@ export default function WhyDoIGetAttachedSoQuickly() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 0.55 }}
+            transition={{ duration: 1.2, delay: 0.25 }}
             className="blog-body"
           >
             <p>Sometimes it&rsquo;s about more than liking someone. It&rsquo;s about what their presence, their attention and the possibility of being chosen come to mean.</p>
@@ -714,7 +714,7 @@ export default function WhyDoIGetAttachedSoQuickly() {
               fontFamily: "'EB Garamond', serif",
               fontSize: "0.82rem",
               color: "var(--tbe-dark-brown)",
-              opacity: 0.45,
+              opacity: 0.75,
               fontStyle: "italic",
               letterSpacing: "0.01em",
             }}

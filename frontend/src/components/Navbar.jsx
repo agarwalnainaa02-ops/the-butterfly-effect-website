@@ -137,7 +137,7 @@ const Navbar = ({ visible = true }) => {
               rel="noopener noreferrer"
               onClick={() => trackWhatsApp("navbar")}
               data-testid="nav-book-session-btn"
-              className="text-[12px] tracking-[0.3em] uppercase pb-1 transition-all duration-500"
+              className="text-[13.5px] tracking-[0.3em] uppercase pb-1 transition-all duration-500"
               style={{
                 fontFamily: "'EB Garamond', serif",
                 color: "var(--tbe-deep-maroon)",
@@ -272,7 +272,7 @@ const Navbar = ({ visible = true }) => {
                   className="btn-primary w-full justify-center"
                   style={{ background: "var(--tbe-deep-maroon)", textDecoration: "none" }}
                 >
-                  Book a Session →
+                  Book a Session&nbsp;→
                 </a>
                 <p
                   className="font-hand text-xl mt-6 text-center"

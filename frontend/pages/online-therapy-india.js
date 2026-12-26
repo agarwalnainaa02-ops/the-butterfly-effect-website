@@ -90,7 +90,7 @@ export default function OnlineTherapyIndia() {
         <JsonLd data={pageSchema} />
       </Head>
 
-      <div style={{ minHeight: "100vh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
+      <div style={{ minHeight: "100svh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
         <Navbar visible={true} />
 
         <main id="main-content">
@@ -426,9 +426,9 @@ export default function OnlineTherapyIndia() {
               className="btn-primary"
               style={{ textDecoration: "none" }}
             >
-              Begin a Conversation →
+              Begin a Conversation&nbsp;→
             </a>
-            <p className="text-sm mt-3" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.55, letterSpacing: "0.03em" }}>
+            <p className="text-sm mt-3" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.75, letterSpacing: "0.03em" }}>
               No pressure. Just a message to begin.
             </p>
             <p

@@ -21,7 +21,7 @@ const Hero = () => {
       ref={ref}
       data-testid="hero-section"
       className="relative w-full"
-      style={{ minHeight: "115vh" }}
+      style={{ minHeight: "115svh" }}
     >
       <motion.div
         className="absolute inset-0 -z-10 overflow-hidden"
@@ -60,7 +60,7 @@ const Hero = () => {
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.4, delay: 0.4, ease: "easeOut" }}
+          transition={{ duration: 1.4, delay: 0.2, ease: "easeOut" }}
           className="eyebrow-body mb-10"
           data-testid="hero-eyebrow"
         >
@@ -88,7 +88,7 @@ const Hero = () => {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 1.4, delay: 1.2 }}
+          transition={{ duration: 1.4, delay: 0.6 }}
           className="mt-14 max-w-xl"
         >
           <p
@@ -104,7 +104,7 @@ const Hero = () => {
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2, delay: 1.6 }}
+          transition={{ duration: 1.2, delay: 0.8 }}
           className="mt-14 flex items-center gap-10 flex-wrap"
         >
           <div className="flex flex-col gap-3">
@@ -118,7 +118,7 @@ const Hero = () => {
                 data-testid="hero-book-session-btn"
                 style={{ textDecoration: "none" }}
               >
-                Book a Session →
+                Book a Session&nbsp;→
               </a>
               <a href="#about" className="btn-ghost" data-testid="hero-learn-more-link">
                 Read about Naina
@@ -136,7 +136,7 @@ const Hero = () => {
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 1.6, delay: 2.2 }}
+          transition={{ duration: 1.6, delay: 1.1 }}
           className="font-hand text-2xl md:text-3xl mt-16 max-w-sm"
           style={{ color: "var(--tbe-warm-brown)", opacity: 0.75 }}
         >
@@ -146,7 +146,7 @@ const Hero = () => {
         <motion.div
           initial={{ opacity: 0, x: -20, y: 40 }}
           animate={{ opacity: 0.55, x: 180, y: -50 }}
-          transition={{ duration: 14, delay: 3.5, ease: "easeInOut" }}
+          transition={{ duration: 14, delay: 1.75, ease: "easeInOut" }}
           className="absolute right-[18%] top-[42%] hidden md:block"
         >
           <Butterfly size={26} color="var(--tbe-warm-brown)" />
@@ -156,11 +156,11 @@ const Hero = () => {
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 0.7 }}
-        transition={{ duration: 1.8, delay: 2.4 }}
+        transition={{ duration: 1.8, delay: 1.2 }}
         className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3"
       >
         <span
-          className="text-[10px] tracking-[0.45em] uppercase animate-breathe"
+          className="text-[12px] tracking-[0.45em] uppercase animate-breathe"
           style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-warm-brown)" }}
         >
           Scroll

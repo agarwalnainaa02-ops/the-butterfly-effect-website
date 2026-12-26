@@ -270,7 +270,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
                 className="btn-primary"
                 style={{ textDecoration: "none" }}
               >
-                Book a Session →
+                Book a Session&nbsp;→
               </a>
             </motion.div>
           </section>
@@ -540,14 +540,14 @@ export default function AnxietyOverthinkingTherapyIndia() {
                   className="btn-primary"
                   style={{ textDecoration: "none" }}
                 >
-                  Book Your Free Discovery Call →
+                  Book Your Free Discovery Call&nbsp;→
                 </a>
                 <p
                   className="text-sm"
                   style={{
                     fontFamily: "'EB Garamond', serif",
                     color: "var(--tbe-dark-brown)",
-                    opacity: 0.55,
+                    opacity: 0.75,
                     letterSpacing: "0.03em",
                   }}
                 >
@@ -622,7 +622,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
                 className="btn-primary"
                 style={{ textDecoration: "none" }}
               >
-                Book a Session →
+                Book a Session&nbsp;→
               </a>
               <p
                 className="font-display italic text-2xl md:text-3xl mt-12"
@@ -645,7 +645,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
                   className="font-display text-lg transition-colors duration-500"
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
-                  Why You Can&rsquo;t Stop Overthinking at Night →
+                  Why You Can&rsquo;t Stop Overthinking at Night&nbsp;→
                 </Link>
               </li>
               <li>
@@ -654,7 +654,7 @@ export default function AnxietyOverthinkingTherapyIndia() {
                   className="font-display text-lg transition-colors duration-500"
                   style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "4px" }}
                 >
-                  Am I Burnt Out or Just Tired? →
+                  Am I Burnt Out or Just Tired?&nbsp;→
                 </Link>
               </li>
             </ul>

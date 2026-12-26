@@ -81,11 +81,11 @@ const FinalCTA = () => {
             data-testid="final-cta-book-btn"
             style={{ textDecoration: "none" }}
           >
-            Book a Session →
+            Book a Session&nbsp;→
           </a>
           <p
             className="text-sm mt-4"
-            style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.55, letterSpacing: "0.03em" }}
+            style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.75, letterSpacing: "0.03em" }}
           >
             No pressure. Just a message to begin.
           </p>

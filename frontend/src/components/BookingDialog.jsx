@@ -100,7 +100,7 @@ const BookingDialog = ({ open, onClose }) => {
                   data-testid="booking-whatsapp-btn"
                   style={{ textDecoration: "none" }}
                 >
-                  Message on WhatsApp →
+                  Message on WhatsApp&nbsp;→
                 </a>
                 <a
                   href="https://instagram.com/thebutterflyeffect_with.nainaa"
@@ -134,7 +134,7 @@ const BookingDialog = ({ open, onClose }) => {
                     e.currentTarget.style.color = "var(--tbe-deep-maroon)";
                   }}
                 >
-                  DM on Instagram →
+                  DM on Instagram&nbsp;→
                 </a>
               </div>
 

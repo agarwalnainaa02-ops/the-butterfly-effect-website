@@ -99,7 +99,7 @@ export default function BlogIndex({ allPostsData, topicsWithPosts }) {
         <JsonLd data={blogSchema} />
       </Head>
 
-      <div style={{ minHeight: "100vh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
+      <div style={{ minHeight: "100svh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
         <Navbar onBookClick={handleBookClick} visible={true} />
 
         {/* Hero strip */}
@@ -320,7 +320,7 @@ export default function BlogIndex({ allPostsData, topicsWithPosts }) {
                       opacity: 0.85,
                     }}
                   >
-                    Read →
+                    Read&nbsp;→
                   </span>
                 </Link>
 

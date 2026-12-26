@@ -22,7 +22,7 @@ const fees = [
     k: "First session",
     v: (
       <Link href="/first-therapy-session" style={inlineLink}>
-        How booking and your first session work →
+        How booking and your first session work&nbsp;→
       </Link>
     ),
   },
@@ -53,7 +53,7 @@ const WhatToExpect = () => {
       data-testid="what-to-expect-section"
       className="relative max-w-7xl mx-auto px-6 md:px-12 py-24 md:py-36"
     >
-      <div className="grid grid-cols-12 gap-y-12 md:gap-20">
+      <div className="grid grid-cols-12 gap-y-12 md:gap-y-20 md:gap-x-4 xl:gap-x-20">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -134,8 +134,8 @@ const WhatToExpect = () => {
                 style={{ color: countsOpen ? "var(--tbe-deep-maroon)" : "var(--tbe-dark-wine)" }}
               >
                 The small moments no one else sees.{" "}
-                <span className="text-sm tracking-[0.2em] uppercase" style={{ color: "var(--tbe-warm-brown)", opacity: 0.65 }}>
-                  {countsOpen ? "less ↑" : "more ↓"}
+                <span className="text-sm tracking-[0.2em] uppercase" style={{ color: "var(--tbe-warm-brown)", opacity: 0.85 }}>
+                  {countsOpen ? "less\u00a0↑" : "more\u00a0↓"}
                 </span>
               </p>
             </button>
@@ -173,9 +173,9 @@ const WhatToExpect = () => {
           data-testid="expect-book-btn"
           style={{ textDecoration: "none" }}
         >
-          Book a Session →
+          Book a Session&nbsp;→
         </a>
-        <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.55, letterSpacing: "0.03em" }}>
+        <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.75, letterSpacing: "0.03em" }}>
           No pressure. Just a message to begin.
         </p>
       </div>
@@ -225,9 +225,9 @@ const WhatToExpect = () => {
             data-testid="fees-book-session-btn"
             style={{ textDecoration: "none" }}
           >
-            Begin a Conversation →
+            Begin a Conversation&nbsp;→
           </a>
-          <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.55, letterSpacing: "0.03em" }}>
+          <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.75, letterSpacing: "0.03em" }}>
             No pressure. Just a message to begin.
           </p>
           <p className="font-hand text-2xl mt-2" style={{ color: "var(--tbe-warm-brown)", opacity: 0.8 }}>

@@ -215,6 +215,14 @@ body::before {
   background: var(--tbe-dark-wine);
   letter-spacing: 0.28em;
 }
+/* Narrow screens: if a label has to wrap, keep it centred and tidy */
+@media (max-width: 480px) {
+  .btn-primary {
+    justify-content: center;
+    text-align: center;
+    line-height: 1.35;
+  }
+}
 .btn-ghost {
   display: inline-flex;
   align-items: center;
@@ -254,6 +262,19 @@ body::before {
 .input-underline::placeholder { color: rgba(47, 35, 35, 0.45); font-style: italic; }
 
 html { scroll-behavior: smooth; }
+
+/* ================================================================
+   Keyboard focus ring (shown for keyboard users only)
+================================================================ */
+:focus-visible {
+  outline: 2px solid var(--tbe-deep-maroon);
+  outline-offset: 3px;
+}
+/* On the dark wine sections the maroon ring would disappear */
+footer :focus-visible,
+#cta :focus-visible {
+  outline-color: var(--tbe-cream);
+}
 
 /* ================================================================
    Blog body typography

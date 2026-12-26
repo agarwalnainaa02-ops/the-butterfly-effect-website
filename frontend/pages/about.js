@@ -87,7 +87,7 @@ export default function About() {
               }}
             />
 
-            <div className="grid grid-cols-12 gap-y-12 md:gap-20 items-center">
+            <div className="grid grid-cols-12 gap-y-12 md:gap-y-20 md:gap-x-4 xl:gap-x-20 items-center">
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -192,14 +192,14 @@ export default function About() {
                   className="btn-primary"
                   style={{ textDecoration: "none" }}
                 >
-                  Book a Session →
+                  Book a Session&nbsp;→
                 </a>
                 <p
                   className="text-sm"
                   style={{
                     fontFamily: "'EB Garamond', serif",
                     color: "var(--tbe-dark-brown)",
-                    opacity: 0.55,
+                    opacity: 0.75,
                     letterSpacing: "0.03em",
                   }}
                 >

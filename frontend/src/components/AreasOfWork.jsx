@@ -106,7 +106,7 @@ const AreasOfWork = () => {
                 >
                   <span
                     className="font-display italic"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "1rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "1rem" }}
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
@@ -118,9 +118,9 @@ const AreasOfWork = () => {
                   </h3>
                   <span
                     className="text-xs tracking-[0.2em] uppercase transition-colors duration-300"
-                    style={{ color: "var(--tbe-warm-brown)", opacity: 0.65 }}
+                    style={{ color: "var(--tbe-warm-brown)", opacity: 0.85 }}
                   >
-                    {isOpen ? "less ↑" : "more ↓"}
+                    {isOpen ? "less\u00a0↑" : "more\u00a0↓"}
                   </span>
                 </button>
 
@@ -149,7 +149,7 @@ const AreasOfWork = () => {
                       className="text-sm mt-3 inline-block transition-colors duration-300"
                       style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "3px" }}
                     >
-                      Read more →
+                      Read more&nbsp;→
                     </Link>
                   )}
                   {i === 3 && (
@@ -158,7 +158,7 @@ const AreasOfWork = () => {
                       className="text-sm mt-3 inline-block transition-colors duration-300"
                       style={{ color: "var(--tbe-warm-brown)", textUnderlineOffset: "3px" }}
                     >
-                      Read more →
+                      Read more&nbsp;→
                     </Link>
                   )}
                 </div>
@@ -177,9 +177,9 @@ const AreasOfWork = () => {
             data-testid="areas-book-btn"
             style={{ textDecoration: "none" }}
           >
-            Book a Session →
+            Book a Session&nbsp;→
           </a>
-          <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.55, letterSpacing: "0.03em" }}>
+          <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.75, letterSpacing: "0.03em" }}>
             No pressure. Just a message to begin.
           </p>
         </div>

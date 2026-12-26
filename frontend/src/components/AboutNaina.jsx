@@ -20,7 +20,7 @@ const AboutNaina = () => {
         }}
       />
 
-      <div className="grid grid-cols-12 gap-y-12 md:gap-20 items-center">
+      <div className="grid grid-cols-12 gap-y-12 md:gap-y-20 md:gap-x-4 xl:gap-x-20 items-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -124,7 +124,7 @@ const AboutNaina = () => {
               cursor: "pointer",
             }}
           >
-            {expanded ? "Read less ↑" : "Read more ↓"}
+            {expanded ? "Read less\u00a0↑" : "Read more\u00a0↓"}
           </button>
 
           <div className="mt-12 flex flex-wrap gap-x-12 gap-y-4 items-start">

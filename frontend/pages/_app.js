@@ -1,6 +1,7 @@
 import "../src/index.css";
 import "../src/App.css";
 import Script from "next/script";
+import { MotionConfig } from "framer-motion";
 import { ebGaramond } from "../lib/fonts";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-TTV9EE7V1G";
@@ -23,7 +24,9 @@ export default function App({ Component, pageProps }) {
           `}</Script>
         </>
       )}
-      <Component {...pageProps} />
+      <MotionConfig reducedMotion="user">
+        <Component {...pageProps} />
+      </MotionConfig>
     </>
   );
 }

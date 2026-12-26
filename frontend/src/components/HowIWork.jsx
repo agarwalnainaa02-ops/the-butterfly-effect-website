@@ -70,7 +70,7 @@ const HowIWork = () => {
                 <div className="flex items-center gap-5">
                   <span
                     className="font-display italic shrink-0"
-                    style={{ color: "var(--tbe-dusty-coral)", fontSize: "1.75rem", width: "2.75rem" }}
+                    style={{ color: "var(--tbe-muted-terracotta)", fontSize: "1.75rem", width: "2.75rem" }}
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>

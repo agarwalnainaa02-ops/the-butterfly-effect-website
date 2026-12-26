@@ -211,14 +211,14 @@ export default function FAQ() {
                 className="btn-primary"
                 style={{ textDecoration: "none" }}
               >
-                Book a Session →
+                Book a Session&nbsp;→
               </a>
               <p
                 className="text-sm"
                 style={{
                   fontFamily: "'EB Garamond', serif",
                   color: "var(--tbe-dark-brown)",
-                  opacity: 0.55,
+                  opacity: 0.75,
                   letterSpacing: "0.03em",
                 }}
               >

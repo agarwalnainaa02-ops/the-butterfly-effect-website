@@ -21,7 +21,7 @@ const Line = ({ line, index }) => (
   <li className="flex items-start gap-6 group" data-testid={`who-line-${index}`}>
     <span
       className="font-display italic mt-1 select-none"
-      style={{ color: "var(--tbe-dusty-coral)", fontSize: "1.5rem", minWidth: "2.5rem" }}
+      style={{ color: "var(--tbe-muted-terracotta)", fontSize: "1.5rem", minWidth: "2.5rem" }}
     >
       {String(index + 1).padStart(2, "0")}
     </span>
@@ -43,7 +43,7 @@ const WhoThisIsFor = () => {
       data-testid="who-this-is-for-section"
       className="relative max-w-7xl mx-auto px-6 md:px-12 py-24 md:py-36"
     >
-      <div className="grid grid-cols-12 gap-y-12 md:gap-x-16">
+      <div className="grid grid-cols-12 gap-y-12 md:gap-x-4 xl:gap-x-16">
         <motion.div
           className="col-span-12 md:col-span-4 md:sticky md:top-32 self-start"
           initial="hidden"
@@ -81,7 +81,7 @@ const WhoThisIsFor = () => {
               <motion.li key={i} variants={fadeUp} className="flex items-start gap-6 group" data-testid={`who-line-${i}`}>
                 <span
                   className="font-display italic mt-1 select-none"
-                  style={{ color: "var(--tbe-dusty-coral)", fontSize: "1.5rem", minWidth: "2.5rem" }}
+                  style={{ color: "var(--tbe-muted-terracotta)", fontSize: "1.5rem", minWidth: "2.5rem" }}
                 >
                   {String(i + 1).padStart(2, "0")}
                 </span>
@@ -122,7 +122,7 @@ const WhoThisIsFor = () => {
               cursor: "pointer",
             }}
           >
-            {expanded ? "See less ↑" : "See more ↓"}
+            {expanded ? "See less\u00a0↑" : "See more\u00a0↓"}
           </button>
         </div>
       </div>
@@ -148,9 +148,9 @@ const WhoThisIsFor = () => {
           data-testid="who-book-btn"
           style={{ textDecoration: "none" }}
         >
-          Book a Session →
+          Book a Session&nbsp;→
         </a>
-        <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.55, letterSpacing: "0.03em" }}>
+        <p className="text-sm" style={{ fontFamily: "'EB Garamond', serif", color: "var(--tbe-dark-brown)", opacity: 0.75, letterSpacing: "0.03em" }}>
           No pressure. Just a message to begin.
         </p>
       </div>

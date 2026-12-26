@@ -150,7 +150,7 @@ const InstagramFeed = () => {
           onMouseEnter={(e) => (e.currentTarget.style.opacity = "1")}
           onMouseLeave={(e) => (e.currentTarget.style.opacity = "0.85")}
         >
-          Follow on Instagram →
+          Follow on Instagram&nbsp;→
         </a>
       </div>
     </section>

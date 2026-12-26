@@ -18,12 +18,12 @@ export default function NotFound() {
         <meta name="robots" content="noindex" />
       </Head>
 
-      <div style={{ minHeight: "100vh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
+      <div style={{ minHeight: "100svh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
         <Navbar onBookClick={handleBookClick} visible={true} />
 
         <main
           className="flex flex-col items-center justify-center text-center px-6"
-          style={{ minHeight: "80vh", paddingTop: "100px" }}
+          style={{ minHeight: "80svh", paddingTop: "100px" }}
         >
           <motion.div
             initial={{ opacity: 0, y: 12 }}
@@ -99,7 +99,7 @@ export default function NotFound() {
                 paddingBottom: "2px",
               }}
             >
-              Or read the blog →
+              Or read the blog&nbsp;→
             </Link>
           </motion.div>
 

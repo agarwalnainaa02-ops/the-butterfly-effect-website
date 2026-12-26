@@ -515,7 +515,7 @@ export default function FirstTherapySession() {
         <JsonLd data={breadcrumb} />
       </Head>
 
-      <div style={{ minHeight: "100vh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
+      <div style={{ minHeight: "100svh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
         <Navbar visible={true} />
 
         <main id="main-content">
@@ -584,7 +584,7 @@ export default function FirstTherapySession() {
                 className="btn-primary"
                 style={{ textDecoration: "none" }}
               >
-                Book a free discovery call →
+                Book a free discovery call&nbsp;→
               </a>
             </div>
           </div>

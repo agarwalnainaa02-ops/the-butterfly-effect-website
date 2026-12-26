@@ -95,7 +95,7 @@ export default function BlogPost({ postData }) {
         <JsonLd data={breadcrumbSchema} />
       </Head>
 
-      <div style={{ minHeight: "100vh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
+      <div style={{ minHeight: "100svh", backgroundColor: "var(--tbe-cream)", overflowX: "hidden" }}>
         <Navbar visible={true} />
 
         <article className="max-w-2xl mx-auto px-6 md:px-8 pt-40 pb-32">
@@ -125,7 +125,7 @@ export default function BlogPost({ postData }) {
           <motion.p
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.1 }}
+            transition={{ duration: 1, delay: 0.05 }}
             style={{
               fontFamily: "'EB Garamond', serif",
               fontSize: "0.78rem",
@@ -158,7 +158,7 @@ export default function BlogPost({ postData }) {
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 1.1, delay: 0.4 }}
+            transition={{ duration: 1.1, delay: 0.2 }}
             className="font-display italic"
             style={{
               fontSize: "1.25rem",
@@ -175,7 +175,7 @@ export default function BlogPost({ postData }) {
           <motion.div
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
-            transition={{ duration: 0.9, delay: 0.5 }}
+            transition={{ duration: 0.9, delay: 0.25 }}
             style={{
               height: "1px",
               background: "rgba(47,35,35,0.18)",
@@ -188,7 +188,7 @@ export default function BlogPost({ postData }) {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 0.55 }}
+            transition={{ duration: 1.2, delay: 0.25 }}
             className="blog-body"
             dangerouslySetInnerHTML={{ __html: postData.contentHtml }}
           />

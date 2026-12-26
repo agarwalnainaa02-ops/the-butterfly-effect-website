@@ -84,7 +84,7 @@ export default function TopicHub({ topic }) {
 
       <div
         style={{
-          minHeight: "100vh",
+          minHeight: "100svh",
           backgroundColor: "var(--tbe-cream)",
           overflowX: "hidden",
         }}
@@ -299,7 +299,7 @@ export default function TopicHub({ topic }) {
               className="btn-primary"
               style={{ display: "inline-block", textDecoration: "none" }}
             >
-              Book via WhatsApp →
+              Book via WhatsApp&nbsp;→
             </a>
           </motion.div>
         </section>
